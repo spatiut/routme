@@ -1,0 +1,25 @@
+{
+  "name": "@semty-backend-v2/vehicles-e2e",
+  "version": "0.0.1",
+  "private": true,
+  "nx": {
+    "implicitDependencies": [
+      "@semty-backend-v2/vehicles"
+    ],
+    "targets": {
+      "e2e": {
+        "executor": "@nx/jest:jest",
+        "outputs": [
+          "{projectRoot}/test-output/jest/coverage"
+        ],
+        "options": {
+          "jestConfig": "apps/vehicles-e2e/jest.config.ts",
+          "passWithNoTests": true
+        },
+        "dependsOn": [
+          "@semty-backend-v2/vehicles:build"
+        ]
+      }
+    }
+  }
+}

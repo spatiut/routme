@@ -1,0 +1,65 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./apps/auth-e2e"
+    },
+    {
+      "path": "./apps/auth"
+    },
+    {
+      "path": "./apps/vehicles-e2e"
+    },
+    {
+      "path": "./apps/vehicles"
+    },
+    {
+      "path": "./apps/booking-e2e"
+    },
+    {
+      "path": "./apps/booking"
+    },
+    {
+      "path": "./apps/api-review-e2e"
+    },
+    {
+      "path": "./apps/api-review"
+    },
+    {
+      "path": "./apps/mail-e2e"
+    },
+    {
+      "path": "./apps/mail"
+    },
+    {
+      "path": "./apps/admin-e2e"
+    },
+    {
+      "path": "./apps/admin"
+    },
+    {
+      "path": "./apps/api-chat-e2e"
+    },
+    {
+      "path": "./apps/api-chat"
+    },
+    {
+      "path": "./apps/places-e2e"
+    },
+    {
+      "path": "./apps/places"
+    },
+    {
+      "path": "./apps/notification-e2e"
+    },
+    {
+      "path": "./apps/notification"
+    }
+  ],
+  "compilerOptions": {
+    "baseUrl": "./",
+    "paths": {}
+  }
+}

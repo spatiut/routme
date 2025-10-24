@@ -1,0 +1,20 @@
+{
+  "monorepo": true,
+  "root": "apps/semty-backend-v2-source",
+  "sourceRoot": "apps/semty-backend-v2-source/src",
+  "compilerOptions": {
+    "webpack": true,
+    "tsConfigPath": "apps/semty-backend-v2-source/tsconfig.app.json"
+  },
+  "projects": {
+    "semty-backend-v2-source": {
+      "type": "application",
+      "root": "apps/semty-backend-v2-source",
+      "entryFile": "main",
+      "sourceRoot": "apps/semty-backend-v2-source/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/semty-backend-v2-source/tsconfig.app.json"
+      }
+    }
+  }
+}
